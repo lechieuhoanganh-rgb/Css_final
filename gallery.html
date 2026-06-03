@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thư Viện Ảnh Flexbox & Nth-Child</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <a href="#main-content" class="skip-link">Skip to Main Content</a>
+
+    <header>
+        <nav class="nav-container">
+            <div class="logo">DEIJ Gallery</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Trang Chủ</a></li>
+                <li><a href="grid.html">Không Gian Grid</a></li>
+                <li><a href="gallery.html">Thư Viện Flex</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <h1>Bộ Sưu Tập Đa Dạng </h1>
+        <p>Trang này sử dụng <strong>Flexbox</strong> làm chủ đạo. Hãy chú ý đường viền (border-radius) của các ảnh thay đổi xen kẽ nhờ cấu trúc bộ chọn <code>nth-child(even)</code> và <code>nth-child(odd)</code> trong file CSS.</p>
+
+        <div class="flex-gallery">
+            
+            <div class="flex-card">
+                <img src="https://images.unsplash.com/photo-1531545514256-b1400bc00f31?auto=format&fit=crop&w=400&q=80" alt="WOC in Tech 1" class="box-model-img">
+                <p style="margin-top:10px; font-weight:bold; text-align:center;">Học tập & Sáng tạo</p>
+            </div>
+
+            <div class="flex-card">
+                <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?auto=format&fit=crop&w=400&q=80" alt="WOC in Tech 2" class="box-model-img">
+                <p style="margin-top:10px; font-weight:bold; text-align:center;">Lãnh đạo & Phát triển</p>
+            </div>
+
+            <div class="flex-card">
+                <img src="https://images.unsplash.com/photo-1573497491208-6b1acb260507?auto=format&fit=crop&w=400&q=80" alt="WOC in Tech 3" class="box-model-img">
+                <p style="margin-top:10px; font-weight:bold; text-align:center;">Thảo luận & Gắn kết</p>
+            </div>
+
+            <div class="flex-card">
+                <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&w=400&q=80" alt="WOC in Tech 4" class="box-model-img">
+                <p style="margin-top:10px; font-weight:bold; text-align:center;">Phân tích Kỹ thuật</p>
+            </div>
+
+            <div class="flex-card">
+                <img src="https://www.worldobesity.org/images/made/images/remote/https_s3-eu-west-1.amazonaws.com/wof-image-bank/Work_AS3A9650_1200_800_s_c1.JPG" alt="WOC in Tech 5" class="box-model-img">
+                <p style="margin-top:10px; font-weight:bold; text-align:center;">Không gian làm việc chung</p>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Hệ thống thư viện ảnh mở DEIJ</p>
+    </footer>
+
+</body>
+</html>
